@@ -12,8 +12,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-%global upstream_ver 29.1.3
-%global package_ver  29.1.3
+%global upstream_ver 29.2
+%global package_ver  29.2
 %global package_ver_release 1
 
 # See https://fedoraproject.org/wiki/Changes/Broken_RPATH_will_fail_rpmbuild
@@ -320,6 +320,9 @@ rm -rf $RPM_BUILD_ROOT
 
 
 %changelog
+* Wed Dec 09 2026 Michael Klishin <mikhail.klishinm@broadcom.com> - 29.2
+- Update to Erlang/OTP 29.2
+
 * Tue Nov 24 2026 Michael Klishin <mikhail.klishinm@broadcom.com> - 29.1.3
 - Update to Erlang/OTP 29.1.3
 
